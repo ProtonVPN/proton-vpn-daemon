@@ -1,3 +1,10 @@
+version: 0.14.4
+time: 2026/12/07 15:54
+author: Axel Langenskiold
+email: axel.langenskiold@proton.ch
+description:
+- "fix: allow api-core >7.0.0 (Axel Langenskiold)"
+---
 version: 0.14.3
 time: 2026/11/20 08:03
 author: Axel Langenskiold
