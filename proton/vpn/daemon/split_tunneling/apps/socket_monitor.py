@@ -32,7 +32,7 @@ BPF_PROGRAM = f"""
 BPF_HASH(pid_map, u32, u32);
 
 int split_tunnel(struct bpf_sock *sk) {{
-    u32 pid = bpf_get_current_pid_tgid();
+    u32 pid = bpf_get_current_pid_tgid() >> 32;
 
     u32 *pid_found = pid_map.lookup(&pid);
 
